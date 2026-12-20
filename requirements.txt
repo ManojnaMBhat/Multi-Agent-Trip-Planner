@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-tavily
+langgraph
+python-dotenv
+streamlit
+pydantic
+openai
+numpy
+scikit-learn
+deepeval
